@@ -1,0 +1,50 @@
+{
+    "accuracy": 0.9952830188679245,
+    "feature_names": [
+        "ph",
+        "temperature",
+        "taste",
+        "odor",
+        "fat",
+        "turbidity",
+        "colour"
+    ],
+    "target_classes": [
+        "high",
+        "low",
+        "medium"
+    ],
+    "report": {
+        "high": {
+            "precision": 1.0,
+            "recall": 0.9791666666666666,
+            "f1-score": 0.9894736842105263,
+            "support": 48.0
+        },
+        "low": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 78.0
+        },
+        "medium": {
+            "precision": 0.9885057471264368,
+            "recall": 1.0,
+            "f1-score": 0.9942196531791907,
+            "support": 86.0
+        },
+        "accuracy": 0.9952830188679245,
+        "macro avg": {
+            "precision": 0.9961685823754789,
+            "recall": 0.9930555555555555,
+            "f1-score": 0.9945644457965722,
+            "support": 212.0
+        },
+        "weighted avg": {
+            "precision": 0.9953372370418564,
+            "recall": 0.9952830188679245,
+            "f1-score": 0.9952718255448852,
+            "support": 212.0
+        }
+    }
+}
